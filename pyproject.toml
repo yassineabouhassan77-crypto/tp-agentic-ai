@@ -1,0 +1,31 @@
+[project]
+name = "tp-agentic-ai"
+version = "0.1.0"
+description = "TP Agentic AI : LangChain, LangGraph, MCP - Service après-vente"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.5.0",
+    "langchain-core>=1.0.0",
+    "langchain-openai>=1.8.0",
+    "langchain-community>=0.4.2",
+    "langchain-experimental>=0.4.2",
+    "langchain-tavily>=0.2.18",
+    "langchain-chroma>=1.2.0",
+    "langchain-text-splitters>=1.0.0",
+    "langchain-mcp-adapters>=0.3.1",
+    "langgraph>=1.2.0",
+    "langgraph-cli[inmem]>=0.4.40",
+    "mcp[cli]>=1.27.0,<2",
+    "chromadb>=1.5.0",
+    "faiss-cpu>=1.16.0",
+    "ddgs>=9.16.0",
+    "pypdf>=6.0.0",
+    "pymupdf>=1.26.0",
+    "reportlab>=4.4.0",
+    "pillow>=11.0.0",
+    "streamlit>=1.50.0",
+    "python-dotenv>=1.2.0",
+    "ipykernel>=7.0.0",
+    "langchain-google-genai>=4.5.3",
+]

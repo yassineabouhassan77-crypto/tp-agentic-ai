@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.langgraph_api/
+# Bases vectorielles régénérées automatiquement
+data/chroma_*/
+partie_D_synthese/data/chroma_db/
+partie_D_synthese/data/figures/
+doc.txt
+*.log
