@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agentic_rag": "./partie_B_langgraph/agentic_rag/rag_graph.py:graph",
+    "sav_orchestrateur": "./partie_D_synthese/orchestrateur.py:graph"
+  },
+  "env": ".env"
+}
