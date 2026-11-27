@@ -1,0 +1,4 @@
+# Fichiers binaires : ne jamais convertir les fins de ligne (sinon PDF / bases corrompus)
+*.pdf binary
+*.png binary
+*.db binary
